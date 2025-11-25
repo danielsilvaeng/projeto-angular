@@ -1,0 +1,181 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "BTxJUZkbfFYIvLW_PPtxx",
+      "type": "rectangle",
+      "x": 348,
+      "y": 191,
+      "width": 310,
+      "height": 126.00000000000003,
+      "angle": 0,
+      "strokeColor": "#ffffff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1791340541,
+      "version": 114,
+      "versionNonce": 1908230643,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763602171227,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "7w8T8l6y1Q6MvCb-YdCTy",
+      "type": "text",
+      "x": 428,
+      "y": 229,
+      "width": 185.4998779296875,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#ffffff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3",
+      "roundness": null,
+      "seed": 1432563411,
+      "version": 37,
+      "versionNonce": 433496403,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763602157094,
+      "link": null,
+      "locked": false,
+      "text": "Componente\n(Html, CSS, JS/TS)",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Componente\n(Html, CSS, JS/TS)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "k5vydN-5F8FT0Dpl_cNci",
+      "type": "arrow",
+      "x": 256.6000061035156,
+      "y": 264.7768919853092,
+      "width": 123.20001220703125,
+      "height": 0.9385796598124518,
+      "angle": 0,
+      "strokeColor": "#ffffff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a4",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2062934498,
+      "version": 166,
+      "versionNonce": 799786210,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763943831014,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          101.20001220703125,
+          -0.9154838521528745
+        ],
+        [
+          123.20001220703125,
+          0.023095807659577326
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false
+    },
+    {
+      "id": "HbAoi55RwoAO0lieg9ApJ",
+      "type": "arrow",
+      "x": 261.5889764985675,
+      "y": 240.1237355239416,
+      "width": 123.20001220703125,
+      "height": 0.9385796598124518,
+      "angle": 0,
+      "strokeColor": "#ffffff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a7",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 747272098,
+      "version": 194,
+      "versionNonce": 1405905406,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763943840580,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          101.20001220703125,
+          -0.9154838521528745
+        ],
+        [
+          123.20001220703125,
+          0.023095807659577326
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#000"
+  },
+  "files": {}
+}
